@@ -1,0 +1,6 @@
+{
+  "name": "ورق — ویرایشگر و تبدیل‌گر فایل ورد",
+  "description": "باز کردن، ویرایش، تبدیل و ذخیره مستقیم فایل‌های مایکروسافت ورد (.docx) با پشتیبانی کامل از زبان فارسی و راست‌به‌چپ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
